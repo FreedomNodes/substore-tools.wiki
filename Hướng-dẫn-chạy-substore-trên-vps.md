@@ -65,11 +65,11 @@ Vào trang https://sub-store.vercel.app, rồi vào phần Settings
 Chọn **Backend Setting**
 ![Screenshot 2024-05-11 at 5 09 52 PM](https://github.com/FreedomNodes/substore-tools/assets/10568426/571e4866-2583-447d-bd47-7c394f635239)
 
-Điền thông tin backend, backend url sẽ có format là `https://{USER_ID}-{SPACE_ID}.hf.space/{BACKEND_ID}`
-Trong đó:
-`USER_ID`: là user id của tài khoản Hugging Face
-`SPACE_ID`: là id lúc mình tạo space ở bước đầu
-`BACKEND_ID`: là id mình đã tạo từ bước trên
+Điền thông tin backend, backend url sẽ có format là `https://{USER_ID}-{SPACE_ID}.hf.space/{BACKEND_ID}`         
+Trong đó:                    
+`USER_ID`: là user id của tài khoản Hugging Face          
+`SPACE_ID`: là id lúc mình tạo space ở bước đầu                  
+`BACKEND_ID`: là id mình đã tạo từ bước trên                    
 
 Sau đó ấn Save
 ![Screenshot 2024-05-11 at 5 16 17 PM](https://github.com/FreedomNodes/substore-tools/assets/10568426/c07df74f-9f41-4958-ab29-95077ace131c)
