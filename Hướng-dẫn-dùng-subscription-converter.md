@@ -18,9 +18,9 @@ Ví dụ dùng config mặc định thì tạo file như sau:
 File local không có nội dung và tạo 1 Script Operator link tới file vừa tạo ở bước 1.  
 File có format là `/api/file/{FILE_ID}#type={TYPE}&source={SOURCE}`. 
 Trong đó:  
-`{FILE_ID}`: là file id file vừa tạo ở bước 1. 
-`{TYPE}`: là tên app muốn chuyển đổi. Ở đây ta điền là `sing-box`. 
-`{SOURCE}`: là id của sub collection trong sub-store ta đã tạo từ đầu.  
+`{FILE_ID}`: là file id file vừa tạo ở bước 1.                                   
+`{TYPE}`: là tên app muốn chuyển đổi. Ở đây ta điền là `sing-box`.                     
+`{SOURCE}`: là id của sub collection trong sub-store ta đã tạo từ đầu.                 
 Ở ví dụ này thì link sẽ là: `/api/file/subscription-converter#type=sing-box&source=abc`. 
 
 File kết quả
