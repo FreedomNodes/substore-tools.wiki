@@ -16,7 +16,7 @@ File vừa tạo
 Ví dụ dùng config mặc định thì tạo file như sau:
 ![IMG_7F6079C11E5C-1](https://github.com/FreedomNodes/substore-tools/assets/10568426/82159310-4f6c-42aa-8ab0-01de243f3ba7)
 File local không có nội dung và tạo 1 Script Operator link tới file vừa tạo ở bước 1.  
-File có format là `/api/file/{FILE_ID}#type={TYPE}&source={SOURCE}`. 
+Link có format là `/api/file/{FILE_ID}#type={TYPE}&source={SOURCE}`. 
 Trong đó:  
 `{FILE_ID}`: là file id file vừa tạo ở bước 1.                                   
 `{TYPE}`: là tên app muốn chuyển đổi. Ở đây ta điền là `sing-box`.                     
