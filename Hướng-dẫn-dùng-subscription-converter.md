@@ -1,4 +1,4 @@
-## Phiên bản hiện tại hỗ trợ cho app sing-box
+## Phiên bản hiện tại hỗ trợ cho app sing-box, clash, surfboard và surge pro
 ### Sau khi tạo được sub collection trong sub-store. Thực hiện tiếp các bước sau:
 #### 1#: Tạo file remote chứa link tới module subscription converter
 Ví dụ với phiên bản 1.9.0: `https://github.com/FreedomNodes/substore-tools/releases/download/1.9.0/subscription-converter-1.9.0.js`
