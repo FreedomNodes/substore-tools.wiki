@@ -1,5 +1,4 @@
 ## Phiên bản hiện tại hỗ trợ cho app surge pro
-### Sau khi tạo được sub collection trong sub-store. Thực hiện tiếp các bước sau:
 #### 1#: Tạo file remote chứa link tới module subscription converter
 Ví dụ với phiên bản 1.11.0: `https://github.com/FreedomNodes/substore-tools/releases/download/1.11.0/subscription-converter-1.11.0.js`
 ![IMG_D45DC8D511F3-1](https://github.com/FreedomNodes/substore-tools/assets/10568426/1b863ac1-0f87-453f-89cd-841dea023daa)
