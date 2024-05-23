@@ -82,7 +82,7 @@ Chọn backend vừa tạo
 ![Screenshot 2024-05-11 at 5 20 27 PM](https://github.com/FreedomNodes/substore-tools/assets/10568426/1c6d13e8-be81-4d52-87d1-cb0ddbce313b)
 
 > [!CAUTION]
-> **Hướng dẫn tự động khôi phục lại substore khi restart lại vps**
+> **Hướng dẫn tự động khôi phục lại substore khi restart lại vps**<br>
 Vào phần **Settings**.                        
 ![Screenshot 2024-05-23 at 1 24 00 PM](https://github.com/FreedomNodes/substore-tools/assets/10568426/a4948940-10aa-4542-acb3-add7bdc6f4ed) 
 <br>Kéo xuống phần **Variables and secrets**. Chọn tạo **New secret**.           
@@ -92,7 +92,7 @@ Phần **Name** điền `SUB_STORE_DATA_URL`. Phần **Value** điền link gist
 
 
 > [!TIP]
-> **Hướng dẫn tự động đồng bộ trên gist về**
+> **Hướng dẫn tự động đồng bộ trên gist về**<br>
 Vào phần **Settings**.                        
 ![Screenshot 2024-05-23 at 1 24 00 PM](https://github.com/FreedomNodes/substore-tools/assets/10568426/a4948940-10aa-4542-acb3-add7bdc6f4ed) 
 <br>Kéo xuống phần **Variables and secrets**. Chọn tạo **New secret**.           
