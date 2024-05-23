@@ -81,6 +81,24 @@ Chọn backend vừa tạo
 
 ![Screenshot 2024-05-11 at 5 20 27 PM](https://github.com/FreedomNodes/substore-tools/assets/10568426/1c6d13e8-be81-4d52-87d1-cb0ddbce313b)
 
+> [!CAUTION]
+> **Hướng dẫn tự động khôi phục lại substore khi restart lại vps**
+Vào phần **Settings**.                        
+![Screenshot 2024-05-23 at 1 24 00 PM](https://github.com/FreedomNodes/substore-tools/assets/10568426/a4948940-10aa-4542-acb3-add7bdc6f4ed) 
+<br>Kéo xuống phần **Variables and secrets**. Chọn tạo **New secret**.           
+![Screenshot 2024-05-23 at 1 26 34 PM](https://github.com/FreedomNodes/substore-tools/assets/10568426/bc7a1880-b937-4a4e-b227-e7b4b5244628)
+Phần **Name** điền `SUB_STORE_DATA_URL`. Phần **Value** điền link gist backup của sub-store. Và cuối cùng ấn **Save**.         
+![Screenshot 2024-05-23 at 1 28 34 PM](https://github.com/FreedomNodes/substore-tools/assets/10568426/f272bc40-73a5-4816-94bb-4858dbb8e3c1)
+
+
+> [!TIP]
+> **Hướng dẫn tự động đồng bộ trên gist về**
+Vào phần **Settings**.                        
+![Screenshot 2024-05-23 at 1 24 00 PM](https://github.com/FreedomNodes/substore-tools/assets/10568426/a4948940-10aa-4542-acb3-add7bdc6f4ed) 
+<br>Kéo xuống phần **Variables and secrets**. Chọn tạo **New secret**.           
+![Screenshot 2024-05-23 at 1 26 34 PM](https://github.com/FreedomNodes/substore-tools/assets/10568426/bc7a1880-b937-4a4e-b227-e7b4b5244628)
+Phần **Name** điền `SUB_STORE_BACKEND_CRON`. Phần **Value** điền `0 0 * * *` (lúc 0h hàng ngày). Và cuối cùng ấn **Save**.     
+![Screenshot 2024-05-23 at 1 40 24 PM](https://github.com/FreedomNodes/substore-tools/assets/10568426/976ac786-1f47-48a0-b1f4-476bacb1d595)
 
 
 
